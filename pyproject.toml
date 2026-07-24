@@ -1,7 +1,10 @@
 [project]
-name = "airbnb"
+name = "airbnb_data_engg_project"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
-dependencies = []
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.12.0",
+    "dbt-snowflake>=1.12.0",
+]
